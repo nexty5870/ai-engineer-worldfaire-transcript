@@ -1,0 +1,24 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Private content — kept locally, never pushed (Twitter/Skool drafts)
+content/
+
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# summarize.sh slide keyframes & downloaded media caches
+slides/
+*.mp4
+*.m4a
+*.webm
+*.mp3
+*.wav
+
+# Logs
+*.log
